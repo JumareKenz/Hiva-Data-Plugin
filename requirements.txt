@@ -1,0 +1,46 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+aiomysql>=0.2.0
+aiohttp>=3.9.0
+pydantic>=2.0.0
+matplotlib>=3.7.0
+plotly>=5.17.0
+pillow>=10.0.0
+kaleido>=0.2.1
+# Vanna AI for enhanced SQL generation
+vanna>=0.5.0
+# MCP SDK (optional - install when available)
+# mcp>=0.1.0
+# V2 State Isolation
+pyyaml>=6.0
+pyjwt>=2.8.0
+# Production Hardening
+hvac>=2.3.0
+redis>=5.0.0
+APScheduler>=3.10.0
+pytz>=2023.3
+# Phase 0: Org DB connections (plug-and-play multi-tenant)
+asyncpg>=0.29.0
+cryptography>=42.0.0
+alembic>=1.13.0
+pytest-asyncio>=0.23.0
+bcrypt>=4.0.0
+psycopg2-binary>=2.9.0
+email-validator>=2.0.0
+
+# Integration bridge: Port 8400 ↔ Port 8001
+httpx>=0.26.0
+motor>=3.6.0
+
+# Schema Sage: semantic intelligence layer
+qdrant-client>=1.9.0
+sentence-transformers>=3.0.0
+
+# SQL AST validation (future-proofing for universal engine)
+sqlglot>=23.0.0
+
+# Portal export endpoints
+python-pptx>=0.6.23
+reportlab>=4.0.0
